@@ -6,4 +6,10 @@
     <string name="cafes">Cafés</string>
     <string name="parque_pet">Parques Pet</string>
     <string name="shopping_center">Shopping Centers</string>
+<!-- Recomendações   -->
+    <string name="recomendacao_1">Recomendação 1</string>
+    <string name="recomendacao_2">Recomendação 2</string>
+    <string name="recomendacao_3">Recomendação 3</string>
+    <string name="recomendacao_4">Recomendação 4</string>
+    <string name="recomendacao_5">Recomendação 5</string>
 </resources>
