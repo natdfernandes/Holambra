@@ -6,16 +6,20 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Card
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
+import com.example.list_app.R
+import com.example.list_app.data.Category
+import com.example.list_app.data.categories
 import com.example.list_app.ui.theme.LIstappTheme
 
 @Composable
-fun CategoryItem(categoryName: String) {
+fun CategoryItem(category: Category) {
     Card() {
         Row(
         ) {
             Text(
-                text = categoryName
+                text = stringResource(category.name)
             )
         }
     }
@@ -24,8 +28,8 @@ fun CategoryItem(categoryName: String) {
 @Composable
 fun CategoryList(){
     LazyColumn() {
-        items((1..10).toList()){
-            CategoryItem(categoryName = "categoria $it")
+        items(categories){ category ->
+            CategoryItem(category)
         }
     }
 }
@@ -33,8 +37,9 @@ fun CategoryList(){
 @Preview
 @Composable
 fun CategoryItemPreview(){
+    val category = Category(R.string.pontos_turistico)
     LIstappTheme() {
-        CategoryItem(categoryName="categoria 1")
+        CategoryItem(category)
     }
 }
 
