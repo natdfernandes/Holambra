@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">LIst-app</string>
+<!-- Categorias -->
+    <string name="pontos_turistico">Pontos Turisticos</string>
+    <string name="restaurantes">Restaurantes</string>
+    <string name="cafes">Cafés</string>
+    <string name="parque_pet">Parques Pet</string>
+    <string name="shopping_center">Shopping Centers</string>
 </resources>
