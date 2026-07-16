@@ -1,5 +1,6 @@
 package com.example.list_app.ui
 
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -8,6 +9,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
 import com.example.list_app.R
 import com.example.list_app.data.Category
 import com.example.list_app.data.categories
@@ -26,8 +28,8 @@ fun CategoryItem(category: Category) {
 }
 
 @Composable
-fun CategoryList(){
-    LazyColumn() {
+fun CategoryList(contentPadding: PaddingValues = PaddingValues(0.dp)) {
+    LazyColumn(contentPadding = contentPadding) {
         items(categories){ category ->
             CategoryItem(category)
         }
