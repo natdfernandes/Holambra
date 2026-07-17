@@ -28,6 +28,13 @@ class CitiesViewModel : ViewModel() {
             state.copy(currentPage = WindowPageState.RECOMMENDED_PLACE_PAGE)
         }
     }
+
+    fun navigateToPreviousPage(currentPage: WindowPageState) {
+        when (currentPage) {
+            WindowPageState.RECOMMENDED_PLACE_PAGE -> navigateToRecommendationPage()
+            else -> navigateToCategoryPage()
+        }
+    }
 }
 
 data class CitiesUiState(
