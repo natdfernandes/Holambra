@@ -8,10 +8,16 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.list_app.ui.CategoryList
 import com.example.list_app.ui.CitiesAppBar
+import com.example.list_app.ui.CitiesViewModel
+import com.example.list_app.ui.RecommendedList
+import com.example.list_app.ui.WindowPageState
 import com.example.list_app.ui.theme.LIstappTheme
 
 class MainActivity : ComponentActivity() {
@@ -32,10 +38,19 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun HolambraApp(modifier: Modifier = Modifier) {
+    val viewModel: CitiesViewModel = viewModel()
+    val uiState by viewModel.uiState.collectAsState()
+
     Scaffold(
         topBar = { CitiesAppBar() }
     ) { innerPadding ->
-        CategoryList(innerPadding)
+        when(uiState.currentPage){
+            WindowPageState.CATEGORY_PAGE -> CategoryList(
+                contentPadding = innerPadding,
+                onClick = { viewModel.navigateToRecommendationPage() }
+            )
+            else -> RecommendedList(innerPadding)
+        }
     }
 }
 

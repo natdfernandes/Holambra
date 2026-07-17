@@ -22,11 +22,15 @@ import com.example.list_app.data.categories
 import com.example.list_app.ui.theme.LIstappTheme
 
 @Composable
-fun CategoryItem(category: Category) {
+fun CategoryItem(
+    category: Category,
+    onItemClick: () -> Unit = {}
+) {
     Card(modifier = Modifier
         .fillMaxWidth()
         .padding(horizontal = 16.dp, vertical = 8.dp),
-        shape = RoundedCornerShape(8.dp)
+        shape = RoundedCornerShape(8.dp),
+        onClick = { onItemClick() }
     ) {
         Row(
             modifier = Modifier
@@ -42,10 +46,13 @@ fun CategoryItem(category: Category) {
 }
 
 @Composable
-fun CategoryList(contentPadding: PaddingValues = PaddingValues(0.dp)) {
+fun CategoryList(
+    contentPadding: PaddingValues = PaddingValues(0.dp),
+    onClick: () -> Unit = {}
+) {
     LazyColumn(contentPadding = contentPadding) {
         items(categories){ category ->
-            CategoryItem(category)
+            CategoryItem(category, onClick)
         }
     }
 }
