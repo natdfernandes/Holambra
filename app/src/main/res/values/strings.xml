@@ -1,5 +1,6 @@
 <resources>
-    <string name="app_name">LIst-app</string>
+    <string name="app_name">List-app</string>
+    <string name="back_button">Back</string>
 <!-- Categorias -->
     <string name="pontos_turistico">Pontos Turisticos</string>
     <string name="restaurantes">Restaurantes</string>
