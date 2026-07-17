@@ -13,4 +13,10 @@
     <string name="recomendacao_3">Recomendação 3</string>
     <string name="recomendacao_4">Recomendação 4</string>
     <string name="recomendacao_5">Recomendação 5</string>
+    <!-- Informações do lugar   -->
+    <string name="nome_do_lugar">Nome do lugar</string>
+    <string name="nome">Nome:</string>
+    <string name="descricao">Descrição:</string>
+    <string name="endereco">Endereço:</string>
+    <string name="avaliacao">Avaliação:</string>
 </resources>
