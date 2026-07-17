@@ -42,7 +42,10 @@ fun HolambraApp(modifier: Modifier = Modifier) {
     val uiState by viewModel.uiState.collectAsState()
 
     Scaffold(
-        topBar = { CitiesAppBar(onBackButtonClick = { viewModel.navigateToPreviousPage(uiState.currentPage) }) }
+        topBar = { CitiesAppBar(
+            onBackButtonClick = { viewModel.navigateToPreviousPage(uiState.currentPage) },
+            shouldDisplayBackButton = viewModel.shouldDisplayBackButton(uiState.currentPage)
+        ) }
     ) { innerPadding ->
         when (uiState.currentPage) {
             WindowPageState.CATEGORY_PAGE -> CategoryList(

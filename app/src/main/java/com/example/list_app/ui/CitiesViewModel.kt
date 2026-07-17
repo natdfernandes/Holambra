@@ -35,6 +35,14 @@ class CitiesViewModel : ViewModel() {
             else -> navigateToCategoryPage()
         }
     }
+
+    fun shouldDisplayBackButton(currentPage: WindowPageState): Boolean {
+        if (currentPage == WindowPageState.RECOMMENDED_PLACE_PAGE || currentPage == WindowPageState.RECOMMENDATION_PAGE) {
+            return true
+        } else {
+            return false
+        }
+    }
 }
 
 data class CitiesUiState(

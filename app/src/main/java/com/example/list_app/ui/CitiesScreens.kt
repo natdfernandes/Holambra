@@ -22,7 +22,10 @@ import com.example.list_app.R
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun CitiesAppBar(onBackButtonClick:() -> Unit) {
+fun CitiesAppBar(
+    onBackButtonClick:() -> Unit,
+    shouldDisplayBackButton: Boolean
+) {
     CenterAlignedTopAppBar(
         title = {
             Row(
@@ -46,11 +49,13 @@ fun CitiesAppBar(onBackButtonClick:() -> Unit) {
             }
         },
         navigationIcon = {
-            IconButton(onClick = onBackButtonClick) {
-                Icon(
-                    imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                    contentDescription = stringResource(R.string.back_button)
-                )
+            if (shouldDisplayBackButton) {
+                IconButton(onClick = onBackButtonClick) {
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                        contentDescription = stringResource(R.string.back_button)
+                    )
+                }
             }
         }
     )
