@@ -19,4 +19,9 @@
     <string name="descricao">Descrição:</string>
     <string name="endereco">Endereço:</string>
     <string name="avaliacao">Avaliação:</string>
+    <!-- Informações sobre o lugar-->
+    <string name="lugar">Moinho povos unidos</string>
+    <string name="descricao_sobre_lugar">Considerado o mais alto da América Latina, o moinho de vento brasileiro fica na estância turística de Holambra, no estado de São Paulo. A atração compõe o clima de Holambra, caracterizado pela forte influência dos imigrantes holandeses.</string>
+    <string name="endereco_moinho">Alameda Maurício de Nasau, 249 - centro, Holambra - SP, 13825-000</string>
+    <string name="avalicao_do_lugar">4.7</string>
 </resources>
