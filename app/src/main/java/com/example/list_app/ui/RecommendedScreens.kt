@@ -21,11 +21,16 @@ import com.example.list_app.data.recommended
 import com.example.list_app.ui.theme.LIstappTheme
 
 @Composable
-fun RecommendedItem(recommendation: Recommendation) {
+fun RecommendedItem(
+    recommendation: Recommendation,
+    onItemClick: () -> Unit = {}
+) {
     Card(modifier = Modifier
         .fillMaxWidth()
         .padding(horizontal = 16.dp, vertical = 8.dp),
-        shape = RoundedCornerShape(8.dp)) {
+        shape = RoundedCornerShape(8.dp),
+        onClick = { onItemClick() }
+    ) {
         Row(
             modifier = Modifier
                 .fillMaxWidth()
@@ -40,10 +45,13 @@ fun RecommendedItem(recommendation: Recommendation) {
 }
 
 @Composable
-fun RecommendedList(contentPadding: PaddingValues = PaddingValues(0.dp)) {
+fun RecommendedList(
+    contentPadding: PaddingValues = PaddingValues(0.dp),
+    onClick: () -> Unit = {}
+) {
     LazyColumn(contentPadding = contentPadding) {
         items(recommended){ recommendation ->
-            RecommendedItem(recommendation)
+            RecommendedItem(recommendation, onClick)
         }
     }
 }

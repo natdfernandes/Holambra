@@ -55,7 +55,9 @@ fun HolambraApp(modifier: Modifier = Modifier) {
             )
 
             WindowPageState.RECOMMENDATION_PAGE -> RecommendedList(
-                innerPadding)
+                innerPadding,
+                onClick = { viewModel.navigateToRecommendedPlacePage()}
+            )
 
             else -> RecommendedPlace(innerPadding)
         }
