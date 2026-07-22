@@ -17,6 +17,7 @@ import com.example.list_app.ui.CategoryList
 import com.example.list_app.ui.CitiesAppBar
 import com.example.list_app.ui.CitiesViewModel
 import com.example.list_app.ui.RecommendedList
+import com.example.list_app.ui.RecommendedPlace
 import com.example.list_app.ui.WindowPageState
 import com.example.list_app.ui.theme.LIstappTheme
 
@@ -53,7 +54,10 @@ fun HolambraApp(modifier: Modifier = Modifier) {
                 onClick = { viewModel.navigateToRecommendationPage() }
             )
 
-            else -> RecommendedList(innerPadding)
+            WindowPageState.RECOMMENDATION_PAGE -> RecommendedList(
+                innerPadding)
+
+            else -> RecommendedPlace(innerPadding)
         }
     }
 }
