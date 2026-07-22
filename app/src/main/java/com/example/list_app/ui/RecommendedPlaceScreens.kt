@@ -43,7 +43,8 @@ fun RecommendedPlace(contentPadding: PaddingValues = PaddingValues(0.dp)) {
         modifier = Modifier
             .fillMaxSize()
             .padding(2.dp)
-            .background(MaterialTheme.colorScheme.secondary),
+            .background(MaterialTheme.colorScheme.secondary)
+            .verticalScroll(rememberScrollState()),
         horizontalAlignment = Alignment.CenterHorizontally) {
         Text(
             text = stringResource(R.string.lugar),
@@ -70,7 +71,6 @@ fun RecommendedPlace(contentPadding: PaddingValues = PaddingValues(0.dp)) {
 
             Column(modifier = Modifier
                 .fillMaxSize()
-                .verticalScroll(rememberScrollState())
                 .padding(8.dp)
                 .background(color = Color.White,
                 shape = RoundedCornerShape(8.dp))
@@ -134,10 +134,6 @@ fun RecommendedPlace(contentPadding: PaddingValues = PaddingValues(0.dp)) {
                         tint = Color.Yellow,
                         modifier = Modifier.size(20.dp)
                     )
-
-
-
-
                 }
             }
 
