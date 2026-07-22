@@ -121,6 +121,13 @@ fun RecommendedPlace(contentPadding: PaddingValues = PaddingValues(0.dp)) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
+                    Text(
+                        text = stringResource(R.string.avalicao_do_lugar),
+                        fontSize = 16.sp,
+                        color = Color.Black,
+                        modifier = Modifier.padding(8.dp)
+                    )
+                    Spacer(modifier = Modifier.width(4.dp))
                     Icon(
                         imageVector = Icons.Filled.Star,
                         contentDescription = "Avaliação",
@@ -128,12 +135,9 @@ fun RecommendedPlace(contentPadding: PaddingValues = PaddingValues(0.dp)) {
                         modifier = Modifier.size(20.dp)
                     )
 
-                    Spacer(modifier = Modifier.width(4.dp))
 
-                    Text(
-                        text = stringResource(R.string.avalicao_do_lugar),
-                        fontSize = 16.sp
-                    )
+
+
                 }
             }
 
