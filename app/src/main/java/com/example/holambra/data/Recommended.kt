@@ -1,7 +1,7 @@
-package com.example.list_app.data
+package com.example.holambra.data
 
 import androidx.annotation.StringRes
-import com.example.list_app.R
+import com.example.holambra.R
 
 data class Recommendation(
     @StringRes val name: Int

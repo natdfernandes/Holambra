@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "LIst-app"
+rootProject.name = "holambra"
 include(":app")

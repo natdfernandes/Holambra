@@ -1,4 +1,4 @@
-package com.example.list_app.ui
+package com.example.holambra.ui
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -34,8 +34,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.list_app.R
-import com.example.list_app.ui.theme.LIstappTheme
+import com.example.holambra.R
+import com.example.holambra.ui.theme.HolambraTheme
 
 @Composable
 fun RecommendedPlace(contentPadding: PaddingValues = PaddingValues(0.dp)) {
@@ -148,7 +148,7 @@ fun RecommendedPlace(contentPadding: PaddingValues = PaddingValues(0.dp)) {
 @Preview
 @Composable
 fun RecommendedPLacePreview(){
-    LIstappTheme() {
+    HolambraTheme() {
         RecommendedPlace()
     }
 }

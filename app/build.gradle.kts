@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.list_app"
+    namespace = "com.example.holambra"
     compileSdk {
         version = release(37) {
             minorApiLevel = 0
@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.list_app"
+        applicationId = "com.example.holambra"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

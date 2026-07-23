@@ -1,4 +1,4 @@
-package com.example.list_app
+package com.example.holambra
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -13,20 +13,20 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.example.list_app.ui.CategoryList
-import com.example.list_app.ui.CitiesAppBar
-import com.example.list_app.ui.CitiesViewModel
-import com.example.list_app.ui.RecommendedList
-import com.example.list_app.ui.RecommendedPlace
-import com.example.list_app.ui.WindowPageState
-import com.example.list_app.ui.theme.LIstappTheme
+import com.example.holambra.ui.CategoryList
+import com.example.holambra.ui.CitiesAppBar
+import com.example.holambra.ui.CitiesViewModel
+import com.example.holambra.ui.RecommendedList
+import com.example.holambra.ui.RecommendedPlace
+import com.example.holambra.ui.WindowPageState
+import com.example.holambra.ui.theme.HolambraTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            LIstappTheme {
+            HolambraTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     HolambraApp(
                         modifier = Modifier.padding(innerPadding)
@@ -67,7 +67,7 @@ fun HolambraApp(modifier: Modifier = Modifier) {
 @Preview(showBackground = true)
 @Composable
 fun HolambraAppPreview() {
-    LIstappTheme {
+    HolambraTheme {
         HolambraApp()
     }
 }

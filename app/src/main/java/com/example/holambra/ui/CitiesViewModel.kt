@@ -1,4 +1,4 @@
-package com.example.list_app.ui
+package com.example.holambra.ui
 
 import androidx.lifecycle.ViewModel
 import kotlinx.coroutines.flow.MutableStateFlow

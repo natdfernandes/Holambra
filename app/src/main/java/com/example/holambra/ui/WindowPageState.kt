@@ -1,4 +1,4 @@
-package com.example.list_app.ui
+package com.example.holambra.ui
 
 enum class WindowPageState {
     CATEGORY_PAGE,

@@ -1,4 +1,4 @@
-package com.example.list_app.ui
+package com.example.holambra.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
@@ -16,10 +16,10 @@ import androidx.compose.ui.draw.blur
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.example.list_app.R
-import com.example.list_app.data.Category
-import com.example.list_app.data.categories
-import com.example.list_app.ui.theme.LIstappTheme
+import com.example.holambra.R
+import com.example.holambra.data.Category
+import com.example.holambra.data.categories
+import com.example.holambra.ui.theme.HolambraTheme
 
 @Composable
 fun CategoryItem(
@@ -61,7 +61,7 @@ fun CategoryList(
 @Composable
 fun CategoryItemPreview(){
     val category = Category(R.string.pontos_turistico)
-    LIstappTheme() {
+    HolambraTheme() {
         CategoryItem(category)
     }
 }
@@ -69,7 +69,7 @@ fun CategoryItemPreview(){
 @Preview
 @Composable
 fun CategoryListPreview(){
-    LIstappTheme() {
+    HolambraTheme() {
         CategoryList()
     }
 }
